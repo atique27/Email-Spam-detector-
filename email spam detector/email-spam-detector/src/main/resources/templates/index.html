@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Spam Detector</title>
+</head>
+<body>
+<h1>Upload .arff File for Naive Bayes Spam Detection</h1>
+<form method="post" action="/upload" enctype="multipart/form-data">
+    <input type="file" name="file" accept=".arff" required />
+    <button type="submit">Upload and Analyze</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Email prediction result</title>
+</head>
+<body>
+<h2>Spam Detection Result</h2>
+<p>The prediction is: <strong th:text="${prediction}">[Prediction]</strong></p>
+<br>
+<a href="/classify">classify email again</a>
+
+</body>
+</html>

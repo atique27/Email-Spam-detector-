@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Spam Detection Result</title>
+</head>
+<body>
+<h1>Result:</h1>
+<pre th:text="${output}"></pre>
+<a href="/">Try another file</a>
+<br>
+<a href="/classify">Check an email to classify spam or ham</a>
+</body>
+</html>
